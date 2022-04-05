@@ -57,3 +57,24 @@ Make an installable version of your app, making it feel more app-like.
 #### Exercise 2: Implement a Service Worker
 
 Consider how you want to implement the Service Worker in your OBA app. Create a job story for this. Make sure that you at least cache and serve a number of static assets with the Worker. Also provide feedback to the user about the online / offline state.
+
+Ik geef de gebruiker een offline pagina waarop ik vertel dat er iets mis is met het internet en dat ze de pagina kunnen herladen of het over een paar minuten nog een keer kunnen proberen. Verder sla ik bepaalde pagina's op in de cache:
+
+* Homepagina
+* Zoekpagina
+* Gezochte, gescande producten die in de database staan
+
+### Week 3
+
+#### Exercise 1: Optimize the performance (Critical Rendering Path) of your application
+
+Ik ben verschillende dingen gaan optimatilezeren:
+
+* Compression: ik heb de package compression geïnstalleerd en toegepast op mijn progressive web app
+* Caching headers ingesteld: ik heb de caching headers ingesteld
+```js
+app.use(/.*-[0-9a-f]{10}\..*/, (req, res, next) => {
+  res.setHeader('Cache-Control', 'max-age=31536000, immutable');
+  next();
+});
+```
