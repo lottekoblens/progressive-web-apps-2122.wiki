@@ -3,20 +3,21 @@
 
 ### Week 1
 
-#### Exercise 1
+#### Exercise 1: Refactor the WAFS App to a server side version with Node.js & Express
 
-1. Installed node.js
-2. Installed express
-3. Tested server by getting Hello world on page
-4. Putting WAFS project in public folder
-5. Rendering WAFS project with ``` app.use(express.static('public')); ```
+1. node.js geïnstalleerd
+2. express geïnstalleerd
+3. De server getest door te kijken of ik een Hello World pagina kreeg (dat werkte)
+4. Het WAFS project in de public folder geplaatst
+5. Het WAFS project gerendert met ``` app.use(express.static('public')); ```
 
-#### Exercise 2
+#### Exercise 2: Tooling
 
-1. Searching for nodemon package 
-2. Installing nodemon
-3. Write script for nodemon:
-``` "scripts": {
+1. Nodemon package opgezocht
+2. Nodemon package geïnstalleerd
+3. Script geschreven voor Nodemon:
+``` 
+"scripts": {
     "test": "test",
     "start": "nodemon index.js"
   }, 
