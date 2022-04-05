@@ -87,3 +87,4 @@ app.use(/.*-[0-9a-f]{10}\..*/, (req, res, next) => {
     <%= product.image_thumb_url %> 200w" 
 alt="Product image">
 ```
+* Aspect-ratio en width images: om de performance te verbeteren moest ik een width en height instellen voor de afbeeldingen. Ik heb de afbeelding op de product pagina dus een width gegeven en een aspect-ratio en de performance ging daardoor enorm omhoog.
