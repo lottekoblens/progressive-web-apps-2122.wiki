@@ -78,3 +78,12 @@ app.use(/.*-[0-9a-f]{10}\..*/, (req, res, next) => {
   next();
 });
 ```
+* Responsive images
+```html
+<img src=<%=product.image_url %> 
+  srcset="
+    <%= product.image_url %> 800w, 
+    <%= product.image_small_url %> 400w, 
+    <%= product.image_thumb_url %> 200w" 
+alt="Product image">
+```
