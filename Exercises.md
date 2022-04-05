@@ -28,7 +28,7 @@
 
 Make an installable version of your app, making it feel more app-like.
 
-1. I made the manifest.json file
+1. Ik heb een manifest.json bestand toegevoegd in mijn public folder.
 
 ```json
 {
