@@ -1,6 +1,10 @@
 ## De service worker
 
+### Waarom heb ik een service worker gebruikt?
+
 De service worker heb ik gebruikt om een eigen offline pagina te kunnen renderen, wanneer de gebruiker geen internet heeft. Hiermee zorg je er dus voor dat de gebruiker niet de standaard 'geen internet' pagina krijgt, maar een offline pagina die aansluit bij de progressive web app. Verder worden er dan dus ook bepaalde pagina's opgeslagen die de gebruiker wel kan bekijken als hij/zij offline is.
+
+### Werking service worker
 
 De werking van de service worker is toegelicht in de code comments, maar waar het op neer komt is dat de html pagina's worden opgeslagen in de cache (mits het niet de scan pagina is of een pagina van een product die niet in de database staat). Als er een pagina niet in de cache staat en de gebruiker is offline, dan zal de offline pagina getoond worden aan de gebruiken.
 
